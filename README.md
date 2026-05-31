@@ -1,22 +1,77 @@
-# Intelligent-Smart-Home-HVAC-Control-using-GA-Optimised-Fuzzy-Logic-Controller-
-A MATLAB-Based Intelligent Energy Management System for Assistive Smart Home Environments
-This project presents the design and optimisation of an intelligent fuzzy logic controller (FLC) for a smart home HVAC and lighting management system using MATLAB and the Fuzzy Logic Toolbox.
+# 🧠 GA-Optimised Intelligent Smart Home Energy Management System
 
-The system simulates an assistive smart home environment capable of making adaptive heating, cooling, and lighting decisions based on environmental sensor inputs such as:
+*A MATLAB-Based Intelligent HVAC and Lighting Control Framework using Fuzzy Logic and Genetic Algorithms*
 
-Temperature
-Ambient Light
-Time of Day
+---
 
-To improve controller performance, a Genetic Algorithm (GA) is implemented to automatically optimise fuzzy membership function parameters. The optimisation process minimises prediction error and improves controller smoothness and energy efficiency.
+# 📌 Project Overview
 
-The project combines:
+This project presents the development of an intelligent smart home energy management system using a Mamdani Fuzzy Logic Controller (FLC) optimised through a Genetic Algorithm (GA).
 
-Fuzzy Logic Control
-Genetic Algorithms
-Smart Home Automation
-Intelligent Energy Management
-MATLAB Simulation & Visualisation
+The system simulates an assistive smart home environment capable of automatically controlling HVAC intensity and window blind positioning using environmental sensor inputs such as temperature, ambient light, and time of day.
+
+The project demonstrates the integration of:
+
+- Fuzzy Logic Control
+- Evolutionary Optimisation
+- Smart Home Automation
+- Intelligent Energy Management
+- MATLAB-Based Simulation
+
+The optimisation process improves controller performance by automatically tuning fuzzy membership function parameters to minimise prediction error and enhance energy-efficient behaviour.
+
+---
+
+# 🚀 Key Features
+
+## ✅ Part 1 — Fuzzy Logic Controller Design
+
+- Mamdani-type Fuzzy Inference System
+- Multi-input intelligent decision architecture
+- HVAC and blind control outputs
+- Triangular membership functions
+- Expert-rule-based reasoning
+- Control surface visualisation
+
+---
+
+## ✅ Part 2 — Genetic Algorithm Optimisation
+
+- Chromosome encoding of membership function parameters
+- Population-based optimisation
+- RMSE fitness minimisation
+- Selection, crossover, and mutation operations
+- Convergence analysis
+- Automated fuzzy parameter tuning
+
+---
+
+## ✅ Part 3 — Performance Evaluation
+
+- MATLAB simulation analysis
+- Original FLC vs GA-optimised FLC comparison
+- Fitness convergence visualisation
+- Error reduction analysis
+- Intelligent control surface comparison
+- Energy efficiency interpretation
+
+---
+
+# 🛠 Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| MATLAB | Main development environment |
+| Fuzzy Logic Toolbox | Fuzzy controller design |
+| Global Optimization Toolbox | Genetic Algorithm optimisation |
+| IEEE LaTeX | Academic paper formatting |
+| GitHub | Version control and project hosting |
+
+---
+
+# 📂 Project Structure
+
+```bash
 smart-home-fuzzy-ga/
 │
 ├── main_flc.m
